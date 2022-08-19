@@ -96,7 +96,7 @@ Notes:
 
 2. Simpan dataset ke dalam variabel df_load
 
-code : https://codeshare.io/vwpMJW
+code : [data_science_in_telco_data_cleansing.py](https://bit.ly/3CjmVAk)
 
 
 # CHAPTER 3
@@ -115,7 +115,7 @@ Hasil yang diharapkan adalah sebagai berikut:
 
 Hasil jumlah ID Customer yang terfilter adalah 7006
 
-code : https://codeshare.io/K8bDNN
+code : [data_science_in_telco_data_cleansing.py](https://bit.ly/3CjmVAk)
 
 ## Memfilter Duplikasi ID Number Pelanggan
 Memastikan bahwa tidak ada Id Number pelanggan yang duplikat. Biasanya duplikasi ID number ini tipenya:
@@ -126,7 +126,7 @@ Gunakan hasil dari pengolahan di tahap sebelumnya df_load untuk diolah di tahap 
 Berikut adalah hasil jumlah Customer ID:
 Hasil jumlah ID Customer yang sudah dihilangkan duplikasinya (distinct) adalah 6993
 
-code : https://codeshare.io/nzMg0E
+code : [data_science_in_telco_data_cleansing.py](https://bit.ly/3CjmVAk)
 
 ## Kesimpulan
 Validitas dari ID Number pelanggan sangat diperlukan untuk memastikan bahwa data yang kita ambil sudah benar. Berdasarkan hasil tersebut, terdapat perbedaan jumlah nomor ID dari data pertama kali di load sampai dengan hasil akhir. Jumlah row data ketika pertama kali di load ada sebanyak 7113 rows dan 22 columns dengan 7017 jumlah ID yang unique. Kemudian setelah di cek validitas dari ID pelanggan, maka tersisa 6993 rows data
@@ -142,7 +142,7 @@ Berikut adalah hasil yang diharapkan:
 Total missing values data dari kolom Churn 43
 Total Rows dan kolom Data setelah dihapus data Missing Values adalah (6950, 22)
 
-code : https://codeshare.io/BAQyKy
+code : [data_science_in_telco_data_cleansing.py](https://bit.ly/3CjmVAk)
 
 ## Mengatasi Missing Values dengan Pengisian Nilai tertentu
 Selain dengan menghapus rows dari data, menangani missing values bisa menggunakan nilai tertentu. Diasumsikan data modeller meminta pengisian missing values dengan kriteria berikut:
@@ -158,7 +158,7 @@ Hasil yang diharapkan:
 ![image](https://user-images.githubusercontent.com/94034809/185296834-9ee015c1-41a7-4f72-8b2d-619b1131e739.png)
 ![image](https://user-images.githubusercontent.com/94034809/185296850-70719cb7-5c5f-4f88-9fd6-438fc1d8c2f1.png)
 
-code : https://codeshare.io/OdmvjP
+code : [data_science_in_telco_data_cleansing.py](https://bit.ly/3CjmVAk)
 
 ## Kesimpulan
 Setelah kita analisis lebih lanjut, ternyata masih ada missing values dari data yang kita sudah validkan Id Number pelanggannya. Missing values terdapat pada kolom Churn, tenure, MonthlyCharges & TotalCharges. Setelah kita tangani dengan cara penghapusan rows dan pengisian rows dengan nilai tertentu, terbukti sudah tidak ada missing values lagi pada data, terbukti dari jumlah missing values masing-masing variable yang bernilai 0. Selanjutnya kita akan melakukan penanganan pencilan (outlier)
@@ -175,7 +175,7 @@ Penggunaan fungsi describe() pada kolom tenure, MonthlyCharges, dan TotalCharges
 
 Melalui fungsi describe() ini kita hanya memperoleh statistik deskriptif ketiga kolom ini. Agar outlier pada ketiga kolom ini dapat dideteksi maka kamu diminta untuk memvisualisasikannya menggunakan boxplot-nya. Setiap satu boxplot ada di satu canvas figure.
 
-code : https://codeshare.io/K8bDlN
+code : [data_science_in_telco_data_cleansing.py](https://bit.ly/3CjmVAk)
 
 ## Mengatasi Outlier
 Setelah kita mengetahui variable mana saja yang terdapat pencilan (outlier), selanjutnya kita akan atasi outlier dengan menggunakan metode interquartile range (IQR). Untuk detail jelasnya, bisa dilihat di ilustrasi di bawah ini:
@@ -190,7 +190,7 @@ Hasil yang diharapkan adalah sebagai berikut:
 ![image](https://user-images.githubusercontent.com/94034809/185299705-7d36c89e-867f-4228-9e66-2c91d095a525.png)
 
 
-code : https://codeshare.io/9O3n07
+code : [data_science_in_telco_data_cleansing.py](https://bit.ly/3CjmVAk)
 
 ## Kesimpulan
 Dari ketiga boxplot dengan variable 'tenure','MonthlyCharges' & 'TotalCharges' terlihat jelas bahwasannya ada outlier. Hal ini bisa di identifikasi dari adanya titik-titik yang berada jauh dari gambar boxplot-nya. Kemudian kalau kita liat persebaran datanya dari kolom max nya juga ada nilai yang sangat tinggi sekali.
@@ -210,7 +210,7 @@ Adapun potongan dari hasil yang diharapkan adalah sebagai berikut:
 
 Notes: Pada gambar hanya ditampilkan sebagian output yang diharapkan.
 
-code : https://codeshare.io/dwlg0e
+code : [data_science_in_telco_data_cleansing.py](https://bit.ly/3CjmVAk)
 
 ## Menstandarisasi Variable Kategorik
 Setelah kita mengeteahui variable mana saja yang ada nilai tidak standard, maka kita standardkan dengan pola terbanyak nya, dengan syarat tanpa mengubah maknanya. Contoh : Iya -> Yes Kemudian liat kembali unique values dari masing-masing variable yang sudah di ubah. Gunakan fungsi replace() untuk menstandardkan nilai.
@@ -219,7 +219,7 @@ Berikut hasil yang diharapkan:
 
 ![image](https://user-images.githubusercontent.com/94034809/185300201-77079fd4-ff62-4bdd-a54f-21721620c880.png)
 
-code : https://codeshare.io/kmYgVw
+code : [data_science_in_telco_data_cleansing.py](https://bit.ly/3CjmVAk)
 
 ## Kesimpulan
 Ketika kita amati lebih jauh dari jumlah unique value dari masing-masing variable kategorik, terlihat jelas bahwa ada beberapa variable yang tidak standar. Variable itu adalah:
