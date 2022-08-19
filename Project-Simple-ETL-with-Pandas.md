@@ -49,7 +49,7 @@ Tugas Anda adalah baca terlebih dahulu dataset ini sebagai CSV agar nantinya bis
 
 File tersebut bisa diakses melalui URL: https://storage.googleapis.com/dqlab-dataset/dqthon-participants.csv.
 
-code : https://codeshare.io/OdmvbW
+`code` : [project_simple_etl_with_pandas](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Project%20Simple%20ETL%20with%20Pandas/project_simple_etl_with_pandas.py)
 
 ## Transform
 Transform merupakan proses melakukan transformasi data, atau perubahan terhadap data. Umumnya seperti:
@@ -67,14 +67,14 @@ Diketahui bahwa kode pos berada di paling akhir dari alamat tersebut.
 Note:
 Jika regex yang dimasukkan tidak bisa menangkap pattern dari value kolom address maka akan menghasilkan NaN.
 
-code : https://codeshare.io/3AKwjB
+`code` : [project_simple_etl_with_pandas](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Project%20Simple%20ETL%20with%20Pandas/project_simple_etl_with_pandas.py)
 
 ## Transform Bagian II - Kota
 Selain kode pos, mereka juga membutuhkan kota dari peserta.
 
 Untuk menyediakan informasi tersebut, buatlah kolom baru bernama city yang didapat dari kolom address. Diasumsikan bahwa kota merupakan sekumpulan karakter yang terdapat setelah nomor jalan diikuti dengan \n (newline character) atau dalam bahasa lainnya yaitu enter.
 
-code : https://codeshare.io/ZJvR4N
+`code` : [project_simple_etl_with_pandas](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Project%20Simple%20ETL%20with%20Pandas/project_simple_etl_with_pandas.py)
 
 ## Transform Bagian III - Github
 Salah satu parameter untuk mengetahui proyek apa saja yang pernah dikerjakan oleh peserta yaitu dari git repository mereka.
@@ -83,7 +83,7 @@ Pada kasus ini kita menggunakan profil github sebagai parameternya. Tugas Anda y
 
 Diketahui bahwa profil github mereka merupakan gabungan dari first_name dan last_name yang sudah di-lowercase.
 
-code : https://codeshare.io/Wd6Zy3
+`code` : [project_simple_etl_with_pandas](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Project%20Simple%20ETL%20with%20Pandas/project_simple_etl_with_pandas.py)
 
 ## Transform Bagian IV - Nomor Handphone
 Jika kita lihat kembali, ternyata nomor handphone yang ada pada data csv kita memiliki format yang berbeda-beda. Maka dari itu, kita perlu untuk melakukan cleansing pada data nomor handphone agar memiliki format yang sama. Anda sebagai Data Engineer diberi privilege untuk menentukan format nomor handphone yang benar. Pada kasus ini mari kita samakan formatnya dengan aturan:
@@ -92,7 +92,7 @@ Jika awalan nomor HP berupa angka 62 atau +62 yang merupakan kode telepon Indone
 Tidak ada tanda baca seperti kurung buka, kurung tutup, strip⟶ ()-
 Tidak ada spasi pada nomor HP nama kolom untuk menyimpan hasil cleansing pada nomor HP yaitu cleaned_phone_number
 
-code : https://codeshare.io/RbJDkE
+`code` : [project_simple_etl_with_pandas](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Project%20Simple%20ETL%20with%20Pandas/project_simple_etl_with_pandas.py)
 
 ## Transform Bagian V - Nama Tim
 Dataset saat ini belum memuat nama tim, dan rupanya dari tim Data Analyst membutuhkan informasi terkait nama tim dari masing-masing peserta.
@@ -101,7 +101,7 @@ Diketahui bahwa nama tim merupakan gabungan nilai dari kolom first_name, last_na
 
 Tugas Anda yakni buatlah kolom baru dengan nama team_name yang memuat informasi nama tim dari peserta.
 
-code : https://codeshare.io/JbnD3d
+`code` : [project_simple_etl_with_pandas](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Project%20Simple%20ETL%20with%20Pandas/project_simple_etl_with_pandas.py)
 
 ## Transform Bagian VI - Email
 Setelah dilihat kembali dari data peserta yang dimiliki, ternyata ada satu informasi yang penting namun belum tersedia, yaitu email.
@@ -141,7 +141,7 @@ Contoh:
   Negara: Korea Utara
   Maka, Email nya: arissetiawan@ud.ac.ku
 
-code : https://codeshare.io/wnEpjD
+`code` : [project_simple_etl_with_pandas](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Project%20Simple%20ETL%20with%20Pandas/project_simple_etl_with_pandas.py)
 
 ## Transform Bagian VII - Tanggal Lahir
 MySQL merupakan salah satu database yang sangat populer dan digunakan untuk menyimpan data berupa tabel, termasuk data hasil pengolahan yang sudah kita lakukan ini nantinya bisa dimasukkan ke MySQL.
@@ -159,7 +159,7 @@ Jika kita lihat kembali pada kolom tanggal lahir terlihat bahwa nilainya belum s
 
 Oleh karena itu, lakukanlah formatting terhadap kolom birth_date menjadi YYYY-MM-DD dan simpan di kolom yang sama.
 
-code : https://codeshare.io/nzMgbY
+`code` : [project_simple_etl_with_pandas](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Project%20Simple%20ETL%20with%20Pandas/project_simple_etl_with_pandas.py)
 
 ## Transform Bagian VII - Tanggal Daftar Kompetisi
 Selain punya aturan mengenai format DATE, MySQL juga memberi aturan pada data yang bertipe DATETIME yaitu YYYY-MM-DD HH:mm:ss dengan keterangan:
@@ -178,7 +178,7 @@ Maka dari itu, tugas Anda yaitu untuk merubah register_time ke format DATETIME s
 
 Simpanlah hasil tersebut ke kolom register_at.
 
-code : https://codeshare.io/LwoDmp
+`code` : [project_simple_etl_with_pandas](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Project%20Simple%20ETL%20with%20Pandas/project_simple_etl_with_pandas.py)
 
 ## Kesimpulan
 Dengan begitu, tibalah kita di penghujung dari chapter bagian transform ini.
