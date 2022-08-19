@@ -84,7 +84,7 @@ Nama kolom yang harus ditampilkan: no_urut, kode_produk, nama_produk, dan harga.
 
 Semua table di atas sudah tersedia, Anda tinggal menulis query Anda dalam Code Editor.
 
-query : [data_engineer_challenge_with_sql](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Data%20Engineer%20Challenge%20with%20SQL/data_engineer_challenge_with_sql.sql)
+`query` : [data_engineer_challenge_with_sql](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Data%20Engineer%20Challenge%20with%20SQL/data_engineer_challenge_with_sql.sql)
 
 ## Thumb drive di DQLab Mart
 
@@ -96,7 +96,7 @@ Nama kolom yang harus ditampilkan: no_urut, kode_produk, nama_produk, dan harga.
 
 Semua table di atas sudah tersedia, Anda tinggal menulis query Anda dalam Code Editor.
 
-query : [data_engineer_challenge_with_sql](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Data%20Engineer%20Challenge%20with%20SQL/data_engineer_challenge_with_sql.sql)
+`query` : [data_engineer_challenge_with_sql](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Data%20Engineer%20Challenge%20with%20SQL/data_engineer_challenge_with_sql.sql)
 
 ## Pelanggan Bergelar
 
@@ -108,7 +108,7 @@ Nama kolom yang harus ditampilkan: no_urut, kode_pelanggan, nama_pelanggan, dan 
 
 Semua table di atas sudah tersedia, Anda tinggal menulis query Anda dalam Code Editor.
 
-query : [data_engineer_challenge_with_sql](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Data%20Engineer%20Challenge%20with%20SQL/data_engineer_challenge_with_sql.sql)
+`query` : [data_engineer_challenge_with_sql](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Data%20Engineer%20Challenge%20with%20SQL/data_engineer_challenge_with_sql.sql)
 
 ## Mengurutkan Nama Pelanggan
 
@@ -120,7 +120,7 @@ Nama kolom yang harus ditampilkan: nama_pelanggan.
 
 Semua table di atas sudah tersedia, Anda tinggal menulis query Anda dalam Code Editor.
 
-query : [data_engineer_challenge_with_sql](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Data%20Engineer%20Challenge%20with%20SQL/data_engineer_challenge_with_sql.sql)
+`query` : [data_engineer_challenge_with_sql](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Data%20Engineer%20Challenge%20with%20SQL/data_engineer_challenge_with_sql.sql)
 
 ## Mengurutkan Nama Pelanggan Tanpa Gelar
 
@@ -132,7 +132,7 @@ Nama kolom yang harus ditampilkan: nama_pelanggan.
 
 Semua table di atas sudah tersedia, Anda tinggal menulis query Anda dalam Code Editor.
 
-query : [data_engineer_challenge_with_sql](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Data%20Engineer%20Challenge%20with%20SQL/data_engineer_challenge_with_sql.sql)
+`query` : [data_engineer_challenge_with_sql](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Data%20Engineer%20Challenge%20with%20SQL/data_engineer_challenge_with_sql.sql)
 
 ## Nama Pelanggan yang Paling Panjang
 
@@ -144,7 +144,7 @@ Nama kolom yang harus ditampilkan: nama_pelanggan.
 
 Semua table di atas sudah tersedia, Anda tinggal menulis query Anda dalam Code Editor.
 
-query : [data_engineer_challenge_with_sql](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Data%20Engineer%20Challenge%20with%20SQL/data_engineer_challenge_with_sql.sql)
+`query` : [data_engineer_challenge_with_sql](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Data%20Engineer%20Challenge%20with%20SQL/data_engineer_challenge_with_sql.sql)
 
 ## Nama Pelanggan yang Paling Panjang dengan Gelar
 
@@ -156,7 +156,7 @@ Nama kolom yang harus ditampilkan: nama_pelanggan.
 
 Semua table di atas sudah tersedia, Anda tinggal menulis query Anda dalam Code Editor.
 
-query : [data_engineer_challenge_with_sql](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Data%20Engineer%20Challenge%20with%20SQL/data_engineer_challenge_with_sql.sql)
+`query` : [data_engineer_challenge_with_sql](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Data%20Engineer%20Challenge%20with%20SQL/data_engineer_challenge_with_sql.sql)
 
 ## Kuantitas Produk yang Banyak Terjual
 
@@ -168,7 +168,7 @@ Nama kolom yang harus ditampilkan: kode_produk, nama_produk,total_qty.
 
 Semua table di atas sudah tersedia, Anda tinggal menulis query Anda dalam Code Editor.
 
-query : [data_engineer_challenge_with_sql](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Data%20Engineer%20Challenge%20with%20SQL/data_engineer_challenge_with_sql.sql)
+`query` : [data_engineer_challenge_with_sql](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Data%20Engineer%20Challenge%20with%20SQL/data_engineer_challenge_with_sql.sql)
 
 ## Pelanggan Paling Tinggi Nilai Belanjanya
 
@@ -180,7 +180,7 @@ Nama kolom yang harus ditampilkan: kode_pelanggan, nama_pelanggan, total_harga.
 
 Semua table di atas sudah tersedia, Anda tinggal menulis query Anda dalam Code Editor.
 
-query : [data_engineer_challenge_with_sql](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Data%20Engineer%20Challenge%20with%20SQL/data_engineer_challenge_with_sql.sql)
+`query` : [data_engineer_challenge_with_sql](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Data%20Engineer%20Challenge%20with%20SQL/data_engineer_challenge_with_sql.sql)
 
 ## Pelanggan yang Belum Pernah Berbelanja
 
@@ -192,7 +192,7 @@ Nama kolom yang harus ditampilkan: kode_pelanggan, nama_pelanggan, alamat.
 
 Semua table di atas sudah tersedia, Anda tinggal menulis query Anda dalam Code Editor.
 
-query : [data_engineer_challenge_with_sql](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Data%20Engineer%20Challenge%20with%20SQL/data_engineer_challenge_with_sql.sql)
+`query` : [data_engineer_challenge_with_sql](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Data%20Engineer%20Challenge%20with%20SQL/data_engineer_challenge_with_sql.sql)
 
 ## Transaksi Belanja dengan Daftar Belanja lebih dari 1
 
@@ -204,4 +204,4 @@ Nama kolom yang harus ditampilkan:  kode_transaksi, kode_pelanggan, nama_pelangg
 
 Semua table di atas sudah tersedia, Anda tinggal menulis query Anda dalam Code Editor.
 
-query : [data_engineer_challenge_with_sql](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Data%20Engineer%20Challenge%20with%20SQL/data_engineer_challenge_with_sql.sql)
+`query` : [data_engineer_challenge_with_sql](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Data%20Engineer%20Challenge%20with%20SQL/data_engineer_challenge_with_sql.sql)
