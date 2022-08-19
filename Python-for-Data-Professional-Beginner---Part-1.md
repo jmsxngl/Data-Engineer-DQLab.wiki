@@ -99,7 +99,7 @@ Aku diberikan tugas oleh Senja untuk menampilkan pesan “Hello World!” pada l
 
 ![image](https://user-images.githubusercontent.com/94034809/185442423-037b8657-b816-4bd4-82d5-9ea3dab2054b.png)
 
-`code` : [python_for_data_professional_beginner_part1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part1.py)
+`code` : [python_for_data_professional_beginner_part_1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part_1.py)
 
 ## Program Pertamaku
 Keren! Aku baru tahu kalau Python memiliki fungsi print() yang berguna untuk menampilkan pesan ke layar pengguna.
@@ -107,7 +107,7 @@ Keren! Aku baru tahu kalau Python memiliki fungsi print() yang berguna untuk men
 Tugas:
 Sekarang aku diberikan tugas dari Senja untuk menampilkan kalimat “Halo Dunia” dan “Riset Bahasa Python” menggunakan fungsi print().
 
-`code` : [python_for_data_professional_beginner_part1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part1.py)
+`code` : [python_for_data_professional_beginner_part_1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part_1.py)
 
 ## Struktur Program Python - Part 1
 Setelah berhasil membuat program sederhana menggunakan Python, aku diminta Senja untuk belajar struktur dari sebuah program Python.
@@ -141,7 +141,7 @@ Ketik Syntax berikut pada Live Code Editor:
 
 ![image](https://user-images.githubusercontent.com/94034809/185443054-cf0a979a-e54c-4632-a8f4-83c13f007ad5.png)
 
-`code` : [python_for_data_professional_beginner_part1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part1.py)
+`code` : [python_for_data_professional_beginner_part_1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part_1.py)
 
 ## Tugas Praktek
 Tantangan belum berakhir. Aku diminta Senja untuk membuat program pengurangan sederhana dengan Python.
@@ -149,7 +149,7 @@ Tantangan belum berakhir. Aku diminta Senja untuk membuat program pengurangan se
 Tugas:
 Deklarasi variable bilangan1 dengan 20, dan bilangan2 dengan 10 dan tampilkan hasil pengurangan bilangan1 & bilangan 2.
 
-`code` : [python_for_data_professional_beginner_part1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part1.py)
+`code` : [python_for_data_professional_beginner_part_1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part_1.py)
 
 ## Tugas Praktek
 “Saya lihat kamu cepat belajar. Gimana kalau kamu coba buat kalkulator sederhana untuk potongan harga dan pajak, Aksara?” komentar Senja padaku.
@@ -158,7 +158,7 @@ Tugas:
 Aku diminta menghitung harga_setelah_potongan dan harga_final. harga_final diperoleh dengan mengalikan harga_setelah_potongan dengan angka 1.1 karena PPN sebesar 10% (100% + 10% = 110% atau 1.1)
 Aku menggunakan variabel harga_asli dengan nilai 20000 dan variabel potongan dengan nilai 2000.
 
-`code` : [python_for_data_professional_beginner_part1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part1.py)
+`code` : [python_for_data_professional_beginner_part_1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part_1.py)
 
 ## Struktur Program Python - Part 2
 Setelah mengerjakan tugas yang diberikan Senja, aku kembali lanjut belajar. Berikut adalah hal-hal baru yang aku pelajari mengenai Python:
@@ -306,7 +306,7 @@ Petunjuk 4: Input data 1, 'dua', 3, 4.0, 5 ke dalam contoh_list
 Petunjuk 5: Rubah Elemen keempat dalam contoh_list menjadi 'empat'
 Petunjuk 6: Tampilkan output elemen keempat yang telah dirubah tersebut menggunakan print statement
 
-`code` : [python_for_data_professional_beginner_part1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part1.py)
+`code` : [python_for_data_professional_beginner_part_1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part_1.py)
 
 ## Sequence Type – Part 2
 Setelah mempelajari tipe data list, aku mempelajari tipe data tuple. Tipe data tuple juga berfungsi untuk menampung sekumpulan data. Tipe data ini diawali dengan tanda kurung buka ( ( ), memisahkan setiap elemen di dalamnya dengan tanda koma ( , ) dan ditutup dengan tanda kurung tutup ( ) ). Sebagai contoh:
@@ -335,7 +335,7 @@ Petunjuk 2: Ambil Elemen pertama dari contoh_tuple untuk menampilkan output 1 me
 Petunjuk 3: Input kembali data Januari sampai dengan April ke dalam contoh_tuple
 Petunjuk 4: Rubah Elemen pertama dalam contoh_tuple menjadi 'Desember'
 
-`code` : [python_for_data_professional_beginner_part1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part1.py)
+`code` : [python_for_data_professional_beginner_part_1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part_1.py)
 
 ## Set Type
 Serupa dengan tipe data sequence, tipe data set digunakan untuk menampung sekumpulan data dengan tipe lainnya. Terdapat dua jenis dari tipe data set yaitu, set dan frozenset.
@@ -380,7 +380,7 @@ Tugas 1:Input data Dewi, Budi, Cici, Linda, Cici kedalam tipe data list dan tamp
 Tugas 2: Input data Dewi, Budi, Cici, Linda, Cici kedalam tipe data set dan tampilkan hasilnya
 Tugas 3: Input data Dewi, Budi, Cici, Linda, Cici kedalam tipe data frozenset dan tampilkan hasilnya
 
-`code` : [python_for_data_professional_beginner_part1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part1.py)
+`code` : [python_for_data_professional_beginner_part_1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part_1.py)
 
 ## Mapping Type
 Tipe data mapping dapat digunakan untuk memetakan sebuah nilai ke nilai lainnya. Dalam Python, tipe data mapping disebut dengan istilah dictionary. Tipe data dictionary dapat dideklarasikan dengan diawali oleh tanda kurung buka kurawal ( { ), memisahkan setiap elemen di dalamnya dengan tanda koma ( , ) dan ditutup dengan tanda kurung tutup ( } ). Setiap elemen pada tipe data dictionary dideklarasikan dengan format:
@@ -404,7 +404,7 @@ Untuk mengakses elemen dari sebuah dictionary, aku hanya perlu menspesifikasikan
 Tugas:
 Menggunakan tipe data mapping, aku diminta Senja untuk menampilkan nama & pekerjaan John Doe, seorang Programmer.
 
-`code` : [python_for_data_professional_beginner_part1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part1.py)
+`code` : [python_for_data_professional_beginner_part_1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part_1.py)
 
 ## Tugas Praktek
 Ternyata seru juga! Aku jadi berniat mengembangkan program kalkulator potongan harga ini untuk beberapa barang sekaligus agar lebih fungsional. Kalau begitu, aku perlu rapikan dulu informasi setiap barang di tabel ini.
@@ -418,12 +418,12 @@ Aku pun mulai mendeklarasikan variabel sepatu, baju, dan celana untuk menampung 
 | Baju Unikloh | 80000 | 8000 |
 | Celana Lepis | 200000 | 60000 |
 
-`code` : [python_for_data_professional_beginner_part1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part1.py)
+`code` : [python_for_data_professional_beginner_part_1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part_1.py)
 
 ## Tugas Praktek
 Setelah berhasil merepresentasikan setiap barang ke dalam tipe data dictionary dengan variabel nama, harga, dan diskon, langkahku selanjutnya adalah: mendeklarasikan list dengan nama daftar_belanja yang berisi data sepatu, baju, dan celana.
 
-`code` : [python_for_data_professional_beginner_part1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part1.py)
+`code` : [python_for_data_professional_beginner_part_1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part_1.py)
 
 ## Tugas Praktek
 Dengan data yang aku miliki, aku bisa menghitung total harga jual dengan potongan harga beserta pajak sebesar 10% dari nilai jual.
@@ -436,7 +436,7 @@ Tips 3. # Hitung harga total
 Tips 4. # Hitung harga kena pajak
 Tips 5. # Cetak total_harga + total_pajak
 
-`code` : [python_for_data_professional_beginner_part1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part1.py)
+`code` : [python_for_data_professional_beginner_part_1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part_1.py)
 
 
 # CHAPTER 3
@@ -609,7 +609,7 @@ Dengan mengikuti masukan Senja, aku dapat menuliskannya ke dalam jumlah baris ya
 Tugas:
 Aku diminta Senja untuk menghitung harga yang harus dibayarkan menggunakan barang senilai 150,000, dengan diskon 30% dan pajak 10%, menggunakan cara yang aku gunakan awal dan cara lebih singkat yang diajarkan Senja. 
 
-`code` : [python_for_data_professional_beginner_part1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part1.py)
+`code` : [python_for_data_professional_beginner_part_1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part_1.py)
 
 ## Nilai Prioritas Operator dalam Python – Part 2
 Dalam bahasa pemrograman Python, tabel berikut mencakup nilai prioritas dan arah pengerjaan dari setiap operator.
@@ -663,7 +663,7 @@ Kenapa tidak terpikirkan olehku, ya? Harusnya aku tidak perlu mendeklarasikan va
 Tugas:
 Dengan cara yang diajarkan Senja, aku akan membuat potongan kode diatas menjadi lebih simpel. Jangan lupa ada pajak 10%.
 
-`code` : [python_for_data_professional_beginner_part1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part1.py)
+`code` : [python_for_data_professional_beginner_part_1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part_1.py)
 
 # CHAPTER 4
 ## Python Conditioning for Decision – Part 1
@@ -701,7 +701,7 @@ Ketika dijalankan, live code editor akan menampilkan output:
 
 ps: Aku juga bisa mengubah nilai x sehingga lebih mudah memahami statemen desisi mana yang akan dieksekusi oleh potongan kode yang telah aku jalankan.
 
-`code` : [python_for_data_professional_beginner_part1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part1.py)
+`code` : [python_for_data_professional_beginner_part_1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part_1.py)
 
 ## Python Conditioning for Decision – Part 3
 Dari yang aku pelajari pada bagian awal dari statemen desisi, operator desisi juga dapat digunakan dengan operator logika. 
@@ -713,7 +713,7 @@ Praktekkan potongan kode berikut dalam live code editor.
 
 ![image](https://user-images.githubusercontent.com/94034809/185454867-5ffb979c-eb12-4aeb-a7f6-c418c811536f.png)
 
-`code` : [python_for_data_professional_beginner_part1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part1.py)
+`code` : [python_for_data_professional_beginner_part_1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part_1.py)
 
 ## Tugas Praktek
 Aku diminta tolong Senja untuk menghitung tagihan pembayaran karena saat ini prosesnya masih manual.
@@ -752,7 +752,7 @@ Tolong masukkan variabel keterangan waktu tersebut di kodemu. Lalu, diatur denga
 1. dan selain itu 'selamat pagi'
 “Oh, oke. Paham,” sahutku sembari merevisi. Saran yang bagus, kedepannya aku harus berpikir kritis.
 
-`code` : [python_for_data_professional_beginner_part1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part1.py)
+`code` : [python_for_data_professional_beginner_part_1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part_1.py)
 
 ## Python Primitive Loop Control
 Loop Control merupakan salah satu fitur yang mengizinkan penggunanya untuk melakukan serangkaian aksi, selama suatu kondisi yang telah ditetapkan bernilai benar. Dalam Python, terdapat dua bentuk primitif dari loop kontrol (struktur pengulangan), yaitu
@@ -781,7 +781,7 @@ Setelah dijalankan, kedua potongan kode akan mencetak output yang sama yaitu 750
 
 Dari tugas di atas, aku belajar bahwa statemen while akan terus menjalankan aksi di dalamnya, selama kondisi yang dituliskan di samping kanan statemen while terus terpenuhi. Melalui penambahan nilai i sebagai salah satu aksi dalam statemen while, saat nilai i = 4, kondisi dari statemen while tidak akan terpenuhi dan eksekusi program akan dilanjutkan ke perintah print(total_tagihan).
 
-`code` : [python_for_data_professional_beginner_part1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part1.py)
+`code` : [python_for_data_professional_beginner_part_1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part_1.py)
 
 ## Python while loops – Part 2
 Dalam sebuah struktur kontrol pengulangan, aku dapat menggunakan perintah break untuk keluar dari struktur pengulangan dan perintah continue untuk melanjutkan proses pengulangan berikutnya. 
@@ -795,7 +795,7 @@ dengan output
 
 ![image](https://user-images.githubusercontent.com/94034809/185455626-2a4e9e7d-8750-48e5-b100-3c0e86853ad6.png)
 
-`code` : [python_for_data_professional_beginner_part1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part1.py)
+`code` : [python_for_data_professional_beginner_part_1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part_1.py)
 
 ## Python while loops – Part 3
 Praktekkan potongan kode berikut menggunakan live code editor.
@@ -806,7 +806,7 @@ Jika dijalankan maka akan mencetak output total tagihan sebesar 750000 (total ta
 
 ![image](https://user-images.githubusercontent.com/94034809/185455784-835bd2cb-f5be-4be6-96f0-e3350f4ea212.png)
 
-`code` : [python_for_data_professional_beginner_part1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part1.py)
+`code` : [python_for_data_professional_beginner_part_1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part_1.py)
 
 ## Python for loops – Part 1
 Untuk perintah for loops, aku mencoba potongan kode ini menggunakan live code editor.
@@ -817,7 +817,7 @@ Jika dijalankan maka akan mencetak output total tagihan sebesar 550000 (total ta
 
 ![image](https://user-images.githubusercontent.com/94034809/185456006-41a81445-b395-4e55-b7da-f1ba9336a4bc.png)
 
-`code` : [python_for_data_professional_beginner_part1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part1.py)
+`code` : [python_for_data_professional_beginner_part_1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part_1.py)
 
 ## Python for loops – Part 2
 Serupa dengan struktur pengulangan while, aku juga dapat memanfaatkan statement break dan continue di dalamnya. Aku mencoba potongan kode di bawah menggunakan live code editor untuk penggunaan statement break.
@@ -836,7 +836,7 @@ Setelah dijalankan akan menghasilkan
 
 ![image](https://user-images.githubusercontent.com/94034809/185456216-299e1158-0324-4ed1-9e96-f8c5b8c6c0b9.png)
 
-`code` : [python_for_data_professional_beginner_part1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part1.py)
+`code` : [python_for_data_professional_beginner_part_1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part_1.py)
 
 ## Python for loops – Part 3
 Ternyata, aku belajar bahwa ada istilah nested loops, yaitu pengulangan bersarang. Dengan nested loops, aku dapat mengkombinasikan (menambahkan) struktur pengulangan lain di dalamnya.  Aku mencoba potongan kode di bawah menggunakan live code editor:
@@ -847,7 +847,7 @@ Pada saat aku jalankan, maka output yang dihasilkan adalah:
 
 ![image](https://user-images.githubusercontent.com/94034809/185456317-06a099cc-6bef-47d4-b6c0-e9fbe8bb4b81.png)
 
-`code` : [python_for_data_professional_beginner_part1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part1.py)
+`code` : [python_for_data_professional_beginner_part_1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part_1.py)
 
 ## Tugas Praktek
 Aku diberi informasi oleh Senja bahwa manajemen cukup puas dengan hasil kalkulator potongan harga dan pajak yang aku kembangkan. Setelahnya, aku diberikan kepercayaan lebih untuk membuat program baru.
@@ -863,7 +863,7 @@ Program yang akan aku bangun akan mengolah sebuah list yang bernama list_cash_fl
 
 Dari list_cash_flow ini, aku akan menghitung total_pengeluaran dan total_pemasukan perusahaan.
 
-`code` : [python_for_data_professional_beginner_part1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part1.py)
+`code` : [python_for_data_professional_beginner_part_1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part_1.py)
 
 # CHAPTER 5
 ## Pendahuluan
@@ -876,7 +876,7 @@ Aku menyambar ponsel di meja dan membuka pesan singkat dari paman tempo hari yan
 
 “Kalau begitu, aku akan masukkan variabel jumlah_hari berisi jumlah hari dalam sebulan dan variabel list_plat_nomor berisi seluruh nomor plat mobil milik paman,” gumamku sendiri. Kalau seperti ini paman hanya perlu mengganti variabel jumlah_hari atau modifikasi variabel list_plat_nomor untuk melacak total pengeluaran paman selama sebulan. Ide Cemerlang!
 
-`code` : [python_for_data_professional_beginner_part1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part1.py)
+`code` : [python_for_data_professional_beginner_part_1](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Python%20for%20Data%20Professional%20Beginner/python_for_data_professional_beginner_part_1.py)
 
 ## Hasil Belajarku
 Wah senangnya! Aku telah berhasil menyelesaikan pelajaran Python pertamaku, Python for Data Professional Beginner - Part 1.
