@@ -84,13 +84,7 @@ Nama kolom yang harus ditampilkan: no_urut, kode_produk, nama_produk, dan harga.
 
 Semua table di atas sudah tersedia, Anda tinggal menulis query Anda dalam Code Editor.
 
-query :
-
-`SELECT * `
-
-`FROM ms_produk `
-
-`WHERE harga > 50000 AND harga < 150000;`
+query : [data_engineer_challenge_with_sql](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Data%20Engineer%20Challenge%20with%20SQL/data_engineer_challenge_with_sql.sql)
 
 ## Thumb drive di DQLab Mart
 
@@ -102,13 +96,7 @@ Nama kolom yang harus ditampilkan: no_urut, kode_produk, nama_produk, dan harga.
 
 Semua table di atas sudah tersedia, Anda tinggal menulis query Anda dalam Code Editor.
 
-query :
-
-`SELECT * `
-
-`FROM ms_produk `
-
-`WHERE nama_produk LIKE '%Flashdisk%';`
+query : [data_engineer_challenge_with_sql](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Data%20Engineer%20Challenge%20with%20SQL/data_engineer_challenge_with_sql.sql)
 
 ## Pelanggan Bergelar
 
@@ -120,17 +108,7 @@ Nama kolom yang harus ditampilkan: no_urut, kode_pelanggan, nama_pelanggan, dan 
 
 Semua table di atas sudah tersedia, Anda tinggal menulis query Anda dalam Code Editor.
 
-query : 
-
-`SELECT * `
-
-`FROM ms_pelanggan `
-
-`WHERE nama_pelanggan LIKE '%S.H.%' `
-
-`OR nama_pelanggan LIKE '%Ir.%' `
-
-`OR nama_pelanggan LIKE '%Drs.%';`
+query : [data_engineer_challenge_with_sql](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Data%20Engineer%20Challenge%20with%20SQL/data_engineer_challenge_with_sql.sql)
 
 ## Mengurutkan Nama Pelanggan
 
@@ -142,13 +120,7 @@ Nama kolom yang harus ditampilkan: nama_pelanggan.
 
 Semua table di atas sudah tersedia, Anda tinggal menulis query Anda dalam Code Editor.
 
-query :
-
-`SELECT nama_pelanggan `
-
-`FROM ms_pelanggan `
-
-`ORDER BY nama_pelanggan;`
+query : [data_engineer_challenge_with_sql](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Data%20Engineer%20Challenge%20with%20SQL/data_engineer_challenge_with_sql.sql)
 
 ## Mengurutkan Nama Pelanggan Tanpa Gelar
 
@@ -160,13 +132,7 @@ Nama kolom yang harus ditampilkan: nama_pelanggan.
 
 Semua table di atas sudah tersedia, Anda tinggal menulis query Anda dalam Code Editor.
 
-query : 
-
-`SELECT nama_pelanggan `
-
-`FROM ms_pelanggan `
-
-`ORDER BY SUBSTRING_INDEX(nama_pelanggan, '. ', -1);`
+query : [data_engineer_challenge_with_sql](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Data%20Engineer%20Challenge%20with%20SQL/data_engineer_challenge_with_sql.sql)
 
 ## Nama Pelanggan yang Paling Panjang
 
@@ -178,13 +144,7 @@ Nama kolom yang harus ditampilkan: nama_pelanggan.
 
 Semua table di atas sudah tersedia, Anda tinggal menulis query Anda dalam Code Editor.
 
-query :
-
-`SELECT nama_pelanggan FROM ms_pelanggan `
-
-`WHERE LENGTH(nama_pelanggan) IN (SELECT MAX(LENGTH(nama_pelanggan)) `
-
-`FROM ms_pelanggan);`
+query : [data_engineer_challenge_with_sql](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Data%20Engineer%20Challenge%20with%20SQL/data_engineer_challenge_with_sql.sql)
 
 ## Nama Pelanggan yang Paling Panjang dengan Gelar
 
@@ -196,17 +156,7 @@ Nama kolom yang harus ditampilkan: nama_pelanggan.
 
 Semua table di atas sudah tersedia, Anda tinggal menulis query Anda dalam Code Editor.
 
-query :
-
-`SELECT nama_pelanggan `
-
-`FROM ms_pelanggan `
-
-`WHERE LENGTH(nama_pelanggan) IN (SELECT MAX(LENGTH(nama_pelanggan)) FROM ms_pelanggan)`
-
-`OR LENGTH(nama_pelanggan) IN (SELECT MIN(LENGTH(nama_pelanggan)) FROM ms_pelanggan) `
-
-`ORDER BY LENGTH(nama_pelanggan) DESC;`
+query : [data_engineer_challenge_with_sql](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Data%20Engineer%20Challenge%20with%20SQL/data_engineer_challenge_with_sql.sql)
 
 ## Kuantitas Produk yang Banyak Terjual
 
@@ -218,19 +168,7 @@ Nama kolom yang harus ditampilkan: kode_produk, nama_produk,total_qty.
 
 Semua table di atas sudah tersedia, Anda tinggal menulis query Anda dalam Code Editor.
 
-query :
-
-`SELECT ms_produk.kode_produk, ms_produk.nama_produk, SUM(tr_penjualan_detail.qty) AS total_qty`
-
-`FROM ms_produk`
-
-`INNER JOIN tr_penjualan_detail`
-
-`ON ms_produk.kode_produk = tr_penjualan_detail.kode_produk`
-
-`GROUP BY ms_produk.kode_produk, nama_produk`
-
-`HAVING total_qty = 7;`
+query : [data_engineer_challenge_with_sql](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Data%20Engineer%20Challenge%20with%20SQL/data_engineer_challenge_with_sql.sql)
 
 ## Pelanggan Paling Tinggi Nilai Belanjanya
 
@@ -242,25 +180,7 @@ Nama kolom yang harus ditampilkan: kode_pelanggan, nama_pelanggan, total_harga.
 
 Semua table di atas sudah tersedia, Anda tinggal menulis query Anda dalam Code Editor.
 
-query :
-
-`SELECT ms_pelanggan.kode_pelanggan, ms_pelanggan.nama_pelanggan,` 
-
-`SUM(tr_penjualan_detail.qty * tr_penjualan_detail.harga_satuan) AS total_harga`
-
-`FROM ms_pelanggan`
-
-`INNER JOIN tr_penjualan`
-
-`ON ms_pelanggan.kode_pelanggan = tr_penjualan.kode_pelanggan`
-
-`INNER JOIN tr_penjualan_detail`
-
-`ON tr_penjualan.kode_transaksi = tr_penjualan_detail.kode_transaksi`
-
-`GROUP BY ms_pelanggan.kode_pelanggan, ms_pelanggan.nama_pelanggan`
-
-`ORDER BY total_harga DESC LIMIT 1;`
+query : [data_engineer_challenge_with_sql](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Data%20Engineer%20Challenge%20with%20SQL/data_engineer_challenge_with_sql.sql)
 
 ## Pelanggan yang Belum Pernah Berbelanja
 
@@ -272,15 +192,7 @@ Nama kolom yang harus ditampilkan: kode_pelanggan, nama_pelanggan, alamat.
 
 Semua table di atas sudah tersedia, Anda tinggal menulis query Anda dalam Code Editor.
 
-code : 
-
-`SELECT kode_pelanggan, nama_pelanggan, alamat`
-
-`FROM ms_pelanggan`
-
-`WHERE kode_pelanggan `
-
-`NOT IN (SELECT kode_pelanggan FROM tr_penjualan);`
+query : [data_engineer_challenge_with_sql](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Data%20Engineer%20Challenge%20with%20SQL/data_engineer_challenge_with_sql.sql)
 
 ## Transaksi Belanja dengan Daftar Belanja lebih dari 1
 
@@ -292,22 +204,4 @@ Nama kolom yang harus ditampilkan:  kode_transaksi, kode_pelanggan, nama_pelangg
 
 Semua table di atas sudah tersedia, Anda tinggal menulis query Anda dalam Code Editor.
 
-query :
-
-`SELECT tr_penjualan.kode_transaksi, tr_penjualan.kode_pelanggan, ms_pelanggan.nama_pelanggan, tr_penjualan.tanggal_transaksi, `
-
-`COUNT(tr_penjualan_detail.qty) AS jumlah_detail`
-
-`FROM tr_penjualan`
-
-`INNER JOIN ms_pelanggan`
-
-`ON tr_penjualan.kode_pelanggan = ms_pelanggan.kode_pelanggan`
-
-`INNER JOIN tr_penjualan_detail`
-
-`ON tr_penjualan.kode_transaksi = tr_penjualan_detail.kode_transaksi`
-
-`GROUP BY tr_penjualan.kode_transaksi, tr_penjualan.kode_pelanggan, ms_pelanggan.nama_pelanggan, tr_penjualan.tanggal_transaksi`
-
-`HAVING jumlah_detail > 1;`
+query : [data_engineer_challenge_with_sql](https://github.com/jmsxngl/Data-Engineer-DQLab/blob/main/Data%20Engineer%20Challenge%20with%20SQL/data_engineer_challenge_with_sql.sql)
